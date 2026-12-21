@@ -1,0 +1,15 @@
+PASS  layer file *-F_Cu.gtl
+PASS  layer file *-B_Cu.gbl
+PASS  layer file *-F_Mask.gts
+PASS  layer file *-B_Mask.gbs
+PASS  layer file *-F_Paste.gtp
+PASS  layer file *-F_Silkscreen.gto
+PASS  layer file *-B_Silkscreen.gbo
+PASS  layer file *-Edge_Cuts.gm1
+PASS  layer file *-PTH.drl
+PASS  panel outline 94.16 x 80.64 mm (edge centre line; expected 94.16 x 80.64 from board 39.08 x 20.88; JLC Standard PCBA needs >= 70 x 70)
+PASS  paste openings 1152 (flashes 1152, regions 0); expected 1152 = 6 boards x 96 SMD footprints x 2 (diode pads pre-tinned), none on J1-J4
+INFO  NLTL_Sharpener_panel-NPTH.drl: 168x 0.50 mm, 4x 2.00 mm
+INFO  NLTL_Sharpener_panel-PTH.drl: 432x 0.20 mm, 408x 0.30 mm, 48x 0.99 mm, 288x 1.00 mm
+INFO  preview docs/gerber_preview.png
+RESULT ALL PASS

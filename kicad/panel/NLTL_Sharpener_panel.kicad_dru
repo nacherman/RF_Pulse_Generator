@@ -1,0 +1,162 @@
+(version 1)
+
+(rule "Board_0-JLC SMD pad to SMD pad, different nets >= 0.15 mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule "Board_0-JLC pad hole to pad hole >= 0.45 mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "Board_0-JLC via hole to hole >= 0.2 mm"
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "Board_0-JLC pad to track >= 0.1 mm"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "Board_0-End-launch connectors J1/J2: their pads, the RF line launch and the GND launch strips (filled shapes, top+bottom, |y| <= 2.5 mm) reach the board edge (intentional ground return at the jack face; the GND fill keeps 0.2 mm)"
+    (severity ignore)
+    (constraint edge_clearance (min 0mm))
+    (condition "A.memberOfFootprint('J1_*') || A.memberOfFootprint('J2_*') || A.NetName == 'Board_0-/RF_LINE' || (A.Type == 'Graphic' && A.NetName == 'Board_0-GND')"))
+
+(rule "Board_0-JLC PTH hole to track >= 0.28 mm (0.35 recommended)"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "Board_1-JLC SMD pad to SMD pad, different nets >= 0.15 mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule "Board_1-JLC pad hole to pad hole >= 0.45 mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "Board_1-JLC via hole to hole >= 0.2 mm"
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "Board_1-JLC pad to track >= 0.1 mm"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "Board_1-End-launch connectors J1/J2: their pads, the RF line launch and the GND launch strips (filled shapes, top+bottom, |y| <= 2.5 mm) reach the board edge (intentional ground return at the jack face; the GND fill keeps 0.2 mm)"
+    (severity ignore)
+    (constraint edge_clearance (min 0mm))
+    (condition "A.memberOfFootprint('J1_*') || A.memberOfFootprint('J2_*') || A.NetName == 'Board_1-/RF_LINE' || (A.Type == 'Graphic' && A.NetName == 'Board_1-GND')"))
+
+(rule "Board_1-JLC PTH hole to track >= 0.28 mm (0.35 recommended)"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "Board_2-JLC SMD pad to SMD pad, different nets >= 0.15 mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule "Board_2-JLC pad hole to pad hole >= 0.45 mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "Board_2-JLC via hole to hole >= 0.2 mm"
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "Board_2-JLC pad to track >= 0.1 mm"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "Board_2-End-launch connectors J1/J2: their pads, the RF line launch and the GND launch strips (filled shapes, top+bottom, |y| <= 2.5 mm) reach the board edge (intentional ground return at the jack face; the GND fill keeps 0.2 mm)"
+    (severity ignore)
+    (constraint edge_clearance (min 0mm))
+    (condition "A.memberOfFootprint('J1_*') || A.memberOfFootprint('J2_*') || A.NetName == 'Board_2-/RF_LINE' || (A.Type == 'Graphic' && A.NetName == 'Board_2-GND')"))
+
+(rule "Board_2-JLC PTH hole to track >= 0.28 mm (0.35 recommended)"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "Board_3-JLC SMD pad to SMD pad, different nets >= 0.15 mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule "Board_3-JLC pad hole to pad hole >= 0.45 mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "Board_3-JLC via hole to hole >= 0.2 mm"
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "Board_3-JLC pad to track >= 0.1 mm"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "Board_3-End-launch connectors J1/J2: their pads, the RF line launch and the GND launch strips (filled shapes, top+bottom, |y| <= 2.5 mm) reach the board edge (intentional ground return at the jack face; the GND fill keeps 0.2 mm)"
+    (severity ignore)
+    (constraint edge_clearance (min 0mm))
+    (condition "A.memberOfFootprint('J1_*') || A.memberOfFootprint('J2_*') || A.NetName == 'Board_3-/RF_LINE' || (A.Type == 'Graphic' && A.NetName == 'Board_3-GND')"))
+
+(rule "Board_3-JLC PTH hole to track >= 0.28 mm (0.35 recommended)"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "Board_4-JLC SMD pad to SMD pad, different nets >= 0.15 mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule "Board_4-JLC pad hole to pad hole >= 0.45 mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "Board_4-JLC via hole to hole >= 0.2 mm"
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "Board_4-JLC pad to track >= 0.1 mm"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "Board_4-End-launch connectors J1/J2: their pads, the RF line launch and the GND launch strips (filled shapes, top+bottom, |y| <= 2.5 mm) reach the board edge (intentional ground return at the jack face; the GND fill keeps 0.2 mm)"
+    (severity ignore)
+    (constraint edge_clearance (min 0mm))
+    (condition "A.memberOfFootprint('J1_*') || A.memberOfFootprint('J2_*') || A.NetName == 'Board_4-/RF_LINE' || (A.Type == 'Graphic' && A.NetName == 'Board_4-GND')"))
+
+(rule "Board_4-JLC PTH hole to track >= 0.28 mm (0.35 recommended)"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+(rule "Board_5-JLC SMD pad to SMD pad, different nets >= 0.15 mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule "Board_5-JLC pad hole to pad hole >= 0.45 mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "Board_5-JLC via hole to hole >= 0.2 mm"
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "Board_5-JLC pad to track >= 0.1 mm"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "Board_5-End-launch connectors J1/J2: their pads, the RF line launch and the GND launch strips (filled shapes, top+bottom, |y| <= 2.5 mm) reach the board edge (intentional ground return at the jack face; the GND fill keeps 0.2 mm)"
+    (severity ignore)
+    (constraint edge_clearance (min 0mm))
+    (condition "A.memberOfFootprint('J1_*') || A.memberOfFootprint('J2_*') || A.NetName == 'Board_5-/RF_LINE' || (A.Type == 'Graphic' && A.NetName == 'Board_5-GND')"))
+
+(rule "Board_5-JLC PTH hole to track >= 0.28 mm (0.35 recommended)"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+
+
+(rule "Panel: mouse-bite holes 0.3 mm apart (JLC mouse-bite spec 0.2-0.3 mm between holes)"
+    (severity ignore)
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.memberOfFootprint('KiKit_MB*') && B.memberOfFootprint('KiKit_MB*')"))
+
+(rule "Panel: mouse bites next to the hand-soldered header courtyards (parts fitted after depanelling)"
+    (severity ignore)
+    (constraint courtyard_clearance)
+    (condition "A.memberOfFootprint('KiKit_MB*') || B.memberOfFootprint('KiKit_MB*')"))

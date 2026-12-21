@@ -1,0 +1,36 @@
+{
+ "args": {
+  "dmin": 0.004,
+  "geo": "geometry.json",
+  "out": "ems_results/video_c080",
+  "junction": "cap",
+  "cj": 0.0795,
+  "excite": 1,
+  "er": 3.66,
+  "tand": 0.0037,
+  "mask": true,
+  "ycrop": 4.5,
+  "fmax": 60000000000.0,
+  "res": 0.025,
+  "end": -80.0,
+  "steps": 55000,
+  "dump": true,
+  "pulse_fc": 40000000000.0,
+  "dump_res": 0.05,
+  "oversample": 6,
+  "norun": false,
+  "xml": false
+ },
+ "mesh": [
+  1830,
+  410,
+  62
+ ],
+ "L_tot": 31.98,
+ "x_l0": -89.41,
+ "x_l1": -78.61000000000001,
+ "args_compat": {
+  "feed": 10.19,
+  "taper": 0.4
+ }
+}

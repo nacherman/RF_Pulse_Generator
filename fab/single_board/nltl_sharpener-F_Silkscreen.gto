@@ -1,0 +1,21 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.4-10.0.4~ubuntu24.04.1*
+G04 #@! TF.CreationDate,2026-12-10T19:12:23+01:00*
+G04 #@! TF.ProjectId,nltl_sharpener,6e6c746c-5f73-4686-9172-70656e65722e,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Legend,Top*
+G04 #@! TF.FilePolarity,Positive*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.4-10.0.4~ubuntu24.04.1) date 2026-12-10 19:12:23*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,0.120000*%
+G04 APERTURE END LIST*
+D10*
+X106840000Y-105220000D02*
+X106840000Y-102570000D01*
+X132239999Y-115659999D02*
+X132239999Y-118309999D01*
+M02*

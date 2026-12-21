@@ -1,0 +1,7 @@
+"Reference","Value","Footprint","Manufacturer","MPN","LCSC","Qty"
+"C1-C48","100p","NLTL:C_01005_RF","Murata","GRM0225C1E101JA02L","C2168619","48"
+"D1-D24","MAVR-011020-14110P","NLTL:MACOM_Case1500_FlipChip","MACOM","MAVR-011020-14110P","C7543716","24"
+"J1","2.4mm IN","NLTL:Cinch_147-0701-251_EdgeLaunch","Cinch","147-0701-251","C3173859","1"
+"J2","2.4mm OUT","NLTL:Cinch_147-0701-251_EdgeLaunch","Cinch","147-0701-251","C3173859","1"
+"J3,J4","2x12 bias -> EVAL-AD5370","NLTL:PinHeader_2x12_P2.54mm_Vertical_NLTL","HCTL","2541WV-2x12P","C5383110","2"
+"RB1-RB24","10k","NLTL:R_0402_GndBridge","UNI-ROYAL","0402WGF1002TCE","C25744","24"

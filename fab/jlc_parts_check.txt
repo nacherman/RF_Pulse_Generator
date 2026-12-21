@@ -1,0 +1,11 @@
+JLCPCB parts library check 2026-12-10
+== C7543716: 1 hit(s)
+    C7543716 extended           stock         0 FlipChip-2_0.8x0.4 MAVR-011020-14110P           -40℃~+125℃ 0.048pF@15V,1MHz、0.097pF@4V,1MHz 100nA@18V 18V Fl
+== C2168619: 1 hit(s)
+    C2168619 extended           stock     33429 01005      GRM0225C1E101JA02L           100pF 25V C0G ±5% 01005 Multilayer Ceramic Capacitors MLCC -
+== C25744: 1 hit(s)
+      C25744 BASIC              stock  32797729 0402       0402WGF1002TCE               -55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃
+== C5383110: 1 hit(s)
+    C5383110 extended           stock      2997 Plugin,P=2.54mm 2541WV-2x12P                 -55℃~+105℃ 2 2.54mm 2.54mm 2.54mm 24P 2x12P 3A 3mm 6mm Brass
+== C3173859: 1 hit(s)
+    C3173859 extended           stock         0 -          147-0701-251                 -40℃~+85℃ 1 50GHz 50Ω Board Side - Coaxial Connectors (RF) R

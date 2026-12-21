@@ -1,0 +1,44 @@
+{
+ "args": {
+  "dmin": 0.008,
+  "geo": "geometry_short_ideal.json",
+  "out": "ems_results/short_ideal",
+  "junction": "cap",
+  "cj": 0.067,
+  "excite": 1,
+  "er": 3.66,
+  "tand": 0.0037,
+  "mask": true,
+  "ycrop": 4.5,
+  "fmax": 40000000000.0,
+  "res": 0.025,
+  "exc_f0": 24000000000.0,
+  "exc_fc": 15000000000.0,
+  "end": -40.0,
+  "steps": 92000,
+  "dump": false,
+  "pulse_fc": 0,
+  "dump_res": 0.05,
+  "oversample": 6,
+  "tcu": 0.038,
+  "maskt": 0.015,
+  "launch": "cinch",
+  "solder": 0.03,
+  "xcrop": 0.0,
+  "jt": 0.02,
+  "norun": false,
+  "xml": false
+ },
+ "mesh": [
+  631,
+  369,
+  69
+ ],
+ "L_tot": 26.58,
+ "x_l0": 10.59,
+ "x_l1": 15.989999999999998,
+ "args_compat": {
+  "feed": 10.19,
+  "taper": 0.4
+ }
+}

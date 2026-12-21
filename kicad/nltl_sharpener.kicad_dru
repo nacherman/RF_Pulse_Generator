@@ -1,0 +1,30 @@
+(version 1)
+# JLCPCB manufacturing rules (2-layer, 1 oz, from jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-02).
+# Board-wide minimums (track/space 0.13 mm, via 0.45/0.20, annular 0.125, hole-to-hole 0.25, edge 0.2,
+# silk-to-pad 0.15, mask web 0.10) are set in gen_pcb.py; these rules add the JLC limits KiCad has no global field for.
+
+(rule "JLC SMD pad to SMD pad, different nets >= 0.15 mm"
+    (constraint clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+(rule "JLC pad hole to pad hole >= 0.45 mm"
+    (constraint hole_to_hole (min 0.45mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "JLC via hole to hole >= 0.2 mm"
+    (constraint hole_to_hole (min 0.2mm))
+    (condition "A.Type == 'Via' && B.Type == 'Via'"))
+
+(rule "JLC pad to track >= 0.1 mm"
+    (constraint clearance (min 0.1mm))
+    (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+(rule "End-launch connectors J1/J2: their pads, the RF line launch and the GND launch strips (filled shapes, top+bottom, |y| <= 2.5 mm) reach the board edge (intentional ground return at the jack face; the GND fill keeps 0.2 mm)"
+    (severity ignore)
+    (constraint edge_clearance (min 0mm))
+    (condition "A.memberOfFootprint('J1') || A.memberOfFootprint('J2') || A.NetName == '/RF_LINE' || (A.Type == 'Graphic' && A.NetName == 'GND')"))
+
+(rule "JLC PTH hole to track >= 0.28 mm (0.35 recommended)"
+    (constraint hole_clearance (min 0.28mm))
+    (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))
+

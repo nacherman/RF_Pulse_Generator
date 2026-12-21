@@ -1,0 +1,18 @@
+PASS  min track width (design rule 0.13)             0.150 mm   (JLCPCB >= 0.100 mm)
+PASS  min via pad diameter                           0.450 mm   (JLCPCB >= 0.450 mm)
+PASS  min via drill                                  0.200 mm   (JLCPCB >= 0.200 mm)
+PASS  min via pad - drill (JLC: >= 0.10, 0.15 preferred)     0.250 mm   (JLCPCB >= 0.150 mm)
+PASS  PTH pad annular ring J1                        0.505 mm   (JLCPCB >= 0.250 mm)
+PASS  PTH pad annular ring J3                        0.350 mm   (JLCPCB >= 0.250 mm)
+PASS  PTH pad annular ring J4                        0.350 mm   (JLCPCB >= 0.250 mm)
+PASS  PTH pad annular ring J2                        0.505 mm   (JLCPCB >= 0.250 mm)
+PASS  hole-to-hole edge, same net (vias)             0.320 mm   (JLCPCB >= 0.200 mm)
+PASS  hole-to-hole edge, different nets              0.992 mm   (JLCPCB >= 0.450 mm)
+PASS  min hole size                                  0.200 mm   (JLCPCB >= 0.200 mm)
+PASS  max hole size                                  1.000 mm   (JLCPCB <= 6.300 mm)
+PASS  min silk text height                           1.000 mm   (JLCPCB >= 1.000 mm)
+PASS  min silk text stroke                           0.180 mm   (JLCPCB >= 0.150 mm)
+PASS  board size min side                           20.930 mm   (JLCPCB >= 6.000 mm)
+INFO  board 39.13 x 20.93 mm, 140 vias, 144 holes, drills [0.2, 0.3, 0.99, 1.0]
+INFO  copper clearance, SMD pad-pad >= 0.15, copper-edge >= 0.2 (except J1/J2 end-launch, intentional), silk-pad >= 0.15, mask web >= 0.10: checked by the KiCad DRC with kicad/nltl_sharpener.kicad_dru (0 violations)
+RESULT ALL PASS

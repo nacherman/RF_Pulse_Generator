@@ -1,0 +1,60 @@
+{
+ "args": {
+  "variant": "gnd",
+  "junction": "open",
+  "cj": 0.08,
+  "M": 8,
+  "p": 0.45,
+  "w": 0.15,
+  "g": 0.2,
+  "w50": 0.8,
+  "g50": 0.127,
+  "H": 1.524,
+  "er": 3.66,
+  "tand": 0.0037,
+  "bump": 0.03,
+  "feed": 4.0,
+  "taper": 0.4,
+  "nodiodes": false,
+  "feedonly": true,
+  "positive": true,
+  "zfine": true,
+  "thirds": 0.008,
+  "fmax": 40000000000.0,
+  "res": 0.01,
+  "excite": 1,
+  "end": -45,
+  "steps": 600000,
+  "out": "ems_results/mesh_z3f_w080",
+  "norun": false,
+  "xml": false
+ },
+ "xd": [
+  4.625,
+  5.075,
+  5.525,
+  5.975,
+  6.425,
+  6.875,
+  7.325,
+  7.775
+ ],
+ "side": [
+  1,
+  -1,
+  1,
+  -1,
+  1,
+  -1,
+  1,
+  -1
+ ],
+ "x_l0": 4.4,
+ "x_l1": 8.0,
+ "L_tot": 12.4,
+ "mesh": [
+  233,
+  314,
+  46
+ ]
+}

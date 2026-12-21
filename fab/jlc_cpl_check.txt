@@ -1,0 +1,2 @@
+432 parts / 864 JLC pads: each on its matching copper pad; max centre offset 0.0 um; no diodes in the CPL (hand-soldered), no hand parts in the CPL
+RESULT PASS

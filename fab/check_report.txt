@@ -1,0 +1,10 @@
+== NLTL sharpener design checks 2026-12-10 19:12
+-- 2 ERC: ERC messages: 0  Errors 0  Warnings 0
+-- 3 DRC (all severities, JLCPCB rules):  Found 0 DRC violations ; Found 0 unconnected pads ; Found 0 Footprint errors ;
+-- 4 2x3 panel (KiKit) + fab package exported to fab/
+-- 4b panel DRC (all severities):  Found 0 DRC violations ; Found 0 unconnected pads ;
+-- 5 DFM: RESULT ALL PASS
+-- 6 JLCPCB CPL: RESULT PASS (432 parts / 864 JLC pads: each on its matching copper pad; max centre offset 0.0 um; no diodes in the CPL (hand-soldered), no hand parts in the CPL)
+-- 7 Gerber: RESULT ALL PASS
+-- 8 JLCPCB parts library/stock: fab/jlc_parts_check.txt
+OVERALL: ALL CHECKS PASS

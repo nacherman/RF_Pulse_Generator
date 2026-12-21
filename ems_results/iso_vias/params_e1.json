@@ -1,0 +1,44 @@
+{
+ "args": {
+  "dmin": 0.008,
+  "geo": "geometry_iso_vias.json",
+  "out": "ems_results/iso_vias",
+  "junction": "cap",
+  "cj": 0.067,
+  "excite": 1,
+  "er": 3.66,
+  "tand": 0.0037,
+  "mask": true,
+  "ycrop": 4.5,
+  "fmax": 28000000000.0,
+  "res": 0.025,
+  "exc_f0": 17000000000.0,
+  "exc_fc": 11000000000.0,
+  "end": -40.0,
+  "steps": 90000,
+  "dump": false,
+  "pulse_fc": 0,
+  "dump_res": 0.05,
+  "oversample": 6,
+  "tcu": 0.038,
+  "maskt": 0.015,
+  "launch": "cinch",
+  "solder": 0.03,
+  "xcrop": 16.0,
+  "jt": 0.02,
+  "norun": false,
+  "xml": false
+ },
+ "mesh": [
+  452,
+  364,
+  59
+ ],
+ "L_tot": 31.98,
+ "x_l0": 10.59,
+ "x_l1": 21.39,
+ "args_compat": {
+  "feed": 10.19,
+  "taper": 0.4
+ }
+}

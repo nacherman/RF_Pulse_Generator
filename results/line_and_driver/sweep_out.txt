@@ -1,0 +1,21 @@
+--- 1) more sections (class C: 0.2 pF, 0.1 nH, 2 ohm), 10 V, 100 ps in
+C, N factor 1.3                                      N= 37  t_out=  13.1 ps  Vpk= 10.59  Vfin= 10.00
+C, N factor 2.0                                      N= 57  t_out=   9.8 ps  Vpk= 13.92  Vfin= 10.01
+C, N factor 3.0                                      N= 85  t_out=   9.0 ps  Vpk= 15.63  Vfin=  9.99
+--- 2) drive amplitude (class C, N factor 2)
+C, V=5 V                                             N= 60  t_out=  13.2 ps  Vpk=  7.31  Vfin=  4.98
+C, V=10 V                                            N= 57  t_out=   9.8 ps  Vpk= 13.92  Vfin= 10.01
+C, V=20 V                                            N= 59  t_out=   7.6 ps  Vpk= 25.36  Vfin= 20.00
+--- 3) slower input edge (class C, 10 V, N factor 2)
+C, t_in=200 ps                                       N=114  t_out=   9.8 ps  Vpk= 13.65  Vfin= 10.00
+C, t_in=300 ps                                       N=160  t_out=  10.1 ps  Vpk= 12.95  Vfin= 10.00
+--- 4) package inductance sensitivity (0.2 pF, 2 ohm, 10 V, 100 ps, N factor 2)
+Ls=0.05 nH                                           N= 57  t_out=   7.9 ps  Vpk= 13.41  Vfin= 10.01
+Ls=0.15 nH                                           N= 57  t_out=  11.3 ps  Vpk= 14.10  Vfin= 10.01
+Ls=0.25 nH                                           N= 57  t_out=  13.9 ps  Vpk= 14.27  Vfin= 10.00
+--- 5) series resistance sensitivity (0.2 pF, 0.1 nH)
+Rs=1.0 ohm                                           N= 57  t_out=   9.5 ps  Vpk= 14.28  Vfin= 10.04
+Rs=4.0 ohm                                           N= 57  t_out=  10.2 ps  Vpk= 13.30  Vfin= 10.00
+--- 6) smaller diode (0.1 pF, 0.1 nH, 3 ohm)
+0.1 pF                                               N=114  t_out=   6.4 ps  Vpk= 13.72  Vfin= 10.00
+done

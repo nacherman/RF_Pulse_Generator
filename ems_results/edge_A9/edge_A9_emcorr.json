@@ -1,0 +1,90 @@
+[
+ {
+  "tau_ps": 8.16,
+  "V": 12.0,
+  "tr_ps": 35.0,
+  "model_t1090_ps": 16.773965653687302,
+  "model_overshoot": 0.2838735394411584,
+  "emcorr_t1090_ps": 24.757614957892734,
+  "emcorr_overshoot": 0.17321105588885496,
+  "ok": true,
+  "fwd_violation": false
+ },
+ {
+  "tau_ps": 8.16,
+  "V": 12.0,
+  "tr_ps": 60.0,
+  "model_t1090_ps": 20.08976011632501,
+  "model_overshoot": 0.10434631373084535,
+  "emcorr_t1090_ps": 28.297049269977784,
+  "emcorr_overshoot": 0.10315444204804851,
+  "ok": true,
+  "fwd_violation": false
+ },
+ {
+  "tau_ps": 8.16,
+  "V": 8.0,
+  "tr_ps": 35.0,
+  "model_t1090_ps": 19.654895172520426,
+  "model_overshoot": 0.24711987919864842,
+  "emcorr_t1090_ps": 26.001827528283254,
+  "emcorr_overshoot": 0.16550826632449,
+  "ok": true,
+  "fwd_violation": false
+ },
+ {
+  "tau_ps": 8.16,
+  "V": 6.0,
+  "tr_ps": 35.0,
+  "model_t1090_ps": 22.374015229272228,
+  "model_overshoot": 0.2136602913165877,
+  "emcorr_t1090_ps": 27.604056355879777,
+  "emcorr_overshoot": 0.15789591920445067,
+  "ok": true,
+  "fwd_violation": false
+ },
+ {
+  "tau_ps": 8.569999999999999,
+  "V": 12.0,
+  "tr_ps": 35.0,
+  "model_t1090_ps": 17.40749102322302,
+  "model_overshoot": 0.2894822256612657,
+  "emcorr_t1090_ps": 24.090045986800686,
+  "emcorr_overshoot": 0.17933902967539797,
+  "ok": true,
+  "fwd_violation": false
+ },
+ {
+  "tau_ps": 8.569999999999999,
+  "V": 12.0,
+  "tr_ps": 60.0,
+  "model_t1090_ps": 20.726911607624928,
+  "model_overshoot": 0.11308320604623567,
+  "emcorr_t1090_ps": 27.714837481376122,
+  "emcorr_overshoot": 0.10273009844858698,
+  "ok": true,
+  "fwd_violation": false
+ },
+ {
+  "tau_ps": 8.569999999999999,
+  "V": 8.0,
+  "tr_ps": 35.0,
+  "model_t1090_ps": 20.254393696565696,
+  "model_overshoot": 0.2540826535755325,
+  "emcorr_t1090_ps": 25.383876225630633,
+  "emcorr_overshoot": 0.17263019032651616,
+  "ok": true,
+  "fwd_violation": false
+ },
+ {
+  "tau_ps": 8.569999999999999,
+  "V": 6.0,
+  "tr_ps": 35.0,
+  "model_t1090_ps": 22.95325131380472,
+  "model_overshoot": 0.22152026680798498,
+  "emcorr_t1090_ps": 27.010608350216568,
+  "emcorr_overshoot": 0.16408246865728385,
+  "ok": true,
+  "fwd_violation": false
+ }
+]
